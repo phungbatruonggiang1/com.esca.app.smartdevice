@@ -1,0 +1,8 @@
+{
+  "id": "vn.sparc.esca.smartdevice",
+  "title": "Smart Device",
+  "type": "native",
+  "main": "/usr/bin/esca-smartdevice",
+  "user": "weston",
+  "removable": false
+}

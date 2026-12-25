@@ -1,0 +1,30 @@
+name: esca_smartdevice
+description: "ESCA Smart Device: the IoT devices of the board, their values, controls, rules and ports, through esca-iotd and esca-busd."
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+# dbus is pure Dart, so nothing native is built for the target.
+dependencies:
+  flutter:
+    sdk: flutter
+  dbus: ^0.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: BeVietnamPro
+      fonts:
+        - asset: fonts/BeVietnamPro-Regular.ttf
+        - asset: fonts/BeVietnamPro-Medium.ttf
+          weight: 500
+        - asset: fonts/BeVietnamPro-SemiBold.ttf
+          weight: 600
+        - asset: fonts/BeVietnamPro-Bold.ttf
+          weight: 700
